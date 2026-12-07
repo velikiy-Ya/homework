@@ -36,7 +36,7 @@ p {
   color: #2c332f;
 }
 .article-title-large {
-  font-size: 48pxs;
+  font-size: 48px;
 }
 .article-title-medium {
   font-size: 36px;
@@ -67,7 +67,7 @@ p {
   width: 528px;
   height: 48px;
 
-  top: 30px;
+  top: 100px;
   left: -373px;
 }
 .img-wrapper-2 {
@@ -82,7 +82,7 @@ p {
   width: 528px;
   height: 48px;
 
-  bottom: 30px;
+  bottom: 136px;
   right: -377px;
 }
 
@@ -93,7 +93,7 @@ p {
   position: absolute;
   top: 50%;
   left: 50%;
-  transform: translate(-100%, -50%);
+  transform: translate(-50%, -50%);
   padding: 0;
   width: 60px;
   height: 60px;
