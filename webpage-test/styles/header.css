@@ -1,0 +1,29 @@
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #d3cbd9;
+}
+.header-contact {
+  color: #858e8a;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 4%;
+  font-weight: 300;
+  text-align: end;
+}
+.header-contact p {
+  margin-bottom: 8px;
+}
+.header-contact a {
+  color: #2c332f;
+  font-size: 18px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+.header-contact a:hover {
+  color: #3596ed;
+}
