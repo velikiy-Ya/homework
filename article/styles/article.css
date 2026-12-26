@@ -26,7 +26,6 @@ p {
   padding-bottom: 120px;
 }
 
-
 .article-title-medium {
   font-size: 36px;
 }
@@ -90,6 +89,14 @@ p {
   border: none;
   border-radius: 50px;
   cursor: pointer;
+  transition:
+    background-color 0.2s;
+}
+.img-icon-active:hover {
+  background-color: #3ca4ff;
+}
+.img-icon-active:not(:disabled):active {
+  background-color: #2d84cf;
 }
 
 .article-list {
